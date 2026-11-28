@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e63aad8d350d1b54c8e8d8f188ddc519, type: 3}
+  m_Name: LevelConfig_09
+  m_EditorClassIdentifier: 
+  _levelName: Phase Lock
+  _levelNumber: 9
+  _loopDuration: 15
+  _cameraOrthoSize: 11.7
+  _playerSpawnPosition: {x: 0, y: 0.05, z: -4.8}
+  _playerSpawnRotation: {x: 0, y: 0, z: 0, w: 1}
+  _objectiveText: Record both switches at about 10s remaining, plus an Echo for the
+    plate.
+  _tutorialMessages: []

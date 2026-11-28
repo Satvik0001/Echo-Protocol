@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e63aad8d350d1b54c8e8d8f188ddc519, type: 3}
+  m_Name: LevelConfig_01
+  m_EditorClassIdentifier: 
+  _levelName: First Echo
+  _levelNumber: 1
+  _loopDuration: 15
+  _cameraOrthoSize: 6.2
+  _playerSpawnPosition: {x: -2.5, y: 0.05, z: -2.5}
+  _playerSpawnRotation: {x: 0, y: 0, z: 0, w: 1}
+  _objectiveText: Stand on the plate, press R, let your Echo open the door
+  _tutorialMessages:
+  - "<b>Record your first echo</b>\nMove with WASD. The marked pressure plate is safe. Stand on it to open the door, then press R while still on the plate."
+  - "<b>Follow your echo</b>\nAfter the rewind, your echo repeats your route and holds the plate. Pass through the open door before the echo expires. The exit portal is safe. Step inside to finish."

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e63aad8d350d1b54c8e8d8f188ddc519, type: 3}
+  m_Name: LevelConfig_03
+  m_EditorClassIdentifier: 
+  _levelName: Perfect Timing
+  _levelNumber: 3
+  _loopDuration: 15
+  _cameraOrthoSize: 8.8
+  _playerSpawnPosition: {x: -4, y: 0.05, z: -5.2}
+  _playerSpawnRotation: {x: 0, y: 0, z: 0, w: 1}
+  _objectiveText: Record a plate holder, press [E] at the switch, then ride the ferry.
+  _tutorialMessages:
+  - "<b>Timed switch | Safe</b>\nStand beside the switch and press E. It powers its circuit briefly. An echo can repeat a recorded switch press."
+  - "<b>Moving platform | Safe to ride</b>\nWait at the dock, then step onto the deck. It carries you across. The chasm below is dangerous. Falling in rewinds the loop."

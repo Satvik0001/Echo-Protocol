@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e63aad8d350d1b54c8e8d8f188ddc519, type: 3}
+  m_Name: LevelConfig_02
+  m_EditorClassIdentifier: 
+  _levelName: Two of Me
+  _levelNumber: 2
+  _loopDuration: 15
+  _cameraOrthoSize: 7.8
+  _playerSpawnPosition: {x: -4.2, y: 0.05, z: -4.5}
+  _playerSpawnRotation: {x: 0, y: 0, z: 0, w: 1}
+  _objectiveText: Power BOTH plates simultaneously using two Echoes
+  _tutorialMessages:
+  - "<b>Hold two plates</b>\nThis door needs both plates at once. Walk to the west plate and press R while standing on it. On the next loop, do the same on the east plate."
+  - "<b>Use the overlap</b>\nWhen both plates light up, cross the doorway. When echoes expire, they release their plates and free their slots. Record a new route to use a slot again."
